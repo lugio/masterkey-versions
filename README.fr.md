@@ -1,14 +1,17 @@
-<p align="center"><img src="docs/images/masterkey.svg" width="96" alt="MasterKey"></p>
+<p align="center"><img src="docs/images/masterkey.svg" width="96" alt="P@ssePartout"></p>
 
-<h1 align="center">MasterKey — versions</h1>
+<h1 align="center">P@ssePartout — versions</h1>
 
 <p align="center"><a href="README.md">English</a></p>
 
-**MasterKey** est un gestionnaire de connexions de bureau écrit en Rust (Tauri 2, Vue 3) : SSH et RDP en onglets, carnet de
+**P@ssePartout** est un gestionnaire de connexions de bureau écrit en Rust (Tauri 2, Vue 3) : SSH et RDP en onglets, carnet de
 connexions, coffre local chiffré et liaison en lecture seule avec Bitwarden / Vaultwarden. Son code est privé jusqu'à la version 1.
 
+> **Anciennement MasterKey**, renommé dans la 0.9.5. La mise à jour remplace l'application installée et garde vos données. Les
+> fichiers gardent `MasterKey` dans leur nom, pour que les versions installées trouvent toujours leurs mises à jour.
+
 Ce dépôt ne contient **aucun code**. Il publie les installeurs Windows signés, les paquets Linux (AppImage, `.deb`, Arch), leurs
-signatures et la fiche `latest.json` que MasterKey lit pour proposer les mises à jour.
+signatures et la fiche `latest.json` que P@ssePartout lit pour proposer les mises à jour.
 
 ## Mises à jour depuis l'application
 
@@ -25,7 +28,7 @@ rappelées avant la relance :
 
 ## Intégrité
 
-- Chaque installeur (Windows) et chaque AppImage (Linux) est signé (minisign). La clé publique est intégrée à MasterKey, qui **refuse tout fichier dont la signature ne
+- Chaque installeur (Windows) et chaque AppImage (Linux) est signé (minisign). La clé publique est intégrée à P@ssePartout, qui **refuse tout fichier dont la signature ne
   correspond pas**, d'où qu'il vienne.
 - La clé privée ne quitte pas le poste du mainteneur ; l'intégration continue ne signe rien.
 - Les installeurs ne sont pas encore signés Authenticode : Windows SmartScreen avertit à la première installation manuelle.
