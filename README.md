@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/images/masterkey.svg" width="96" alt="MasterKey"></p>
+<p align="center"><img src="docs/images/masterkey.svg" width="96" alt="P@ssePartout"></p>
 
-<h1 align="center">MasterKey — releases</h1>
+<h1 align="center">P@ssePartout — releases</h1>
 
 <p align="center">
   <a href="https://github.com/lugio/masterkey-versions/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/lugio/masterkey-versions?label=version"></a>
@@ -10,11 +10,14 @@
 
 <p align="center"><a href="README.fr.md">Français</a></p>
 
-**MasterKey** is a desktop connection manager written in Rust (Tauri 2, Vue 3): SSH and RDP in tabs, a bookmark tree, a local
+**P@ssePartout** is a desktop connection manager written in Rust (Tauri 2, Vue 3): SSH and RDP in tabs, a bookmark tree, a local
 encrypted vault and a read-only link to Bitwarden / Vaultwarden. Its source code is private until version 1.
 
+> **Formerly MasterKey**, renamed in 0.9.5. The update replaces the installed application and keeps your data. File names keep
+> `MasterKey`, so that installed versions go on finding their updates.
+
 This repository holds **no code**. It publishes the signed Windows installers, the Linux packages (AppImage, `.deb`, Arch), their
-signatures and the `latest.json` file that MasterKey reads to offer updates.
+signatures and the `latest.json` file that P@ssePartout reads to offer updates.
 
 ## Updates from inside the app
 
@@ -31,7 +34,7 @@ listed before the restart:
 
 ## Integrity
 
-- Every installer (Windows) and AppImage (Linux) is signed with minisign. The public key is built into MasterKey, which **refuses any file whose signature does
+- Every installer (Windows) and AppImage (Linux) is signed with minisign. The public key is built into P@ssePartout, which **refuses any file whose signature does
   not match**, wherever it comes from.
 - The private key never leaves the maintainer's workstation; continuous integration does not sign anything.
 - The installers themselves are not yet Authenticode-signed: Windows SmartScreen will warn on the first manual install.
